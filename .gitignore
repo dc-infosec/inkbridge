@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+cache/
+out/
+*.zip
+*.tif
+*.tiff
+*.zarr/
+inkbridge-t2/
+*.part

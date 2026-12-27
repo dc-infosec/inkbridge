@@ -1,0 +1,124 @@
+{
+  "0500p2-1": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "0841-1742": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "0841-w00": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "0841-1445": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "0139-w035": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "0139-w040": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "0139-w039": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "0139-w041": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "0139-w044": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "1667-w029": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "1667-w028": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "1667-w031": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "1667-w018": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "1667-w013": {
+    "objects": 26,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr"
+    ]
+  },
+  "1667-w023": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  },
+  "0009b-0557": {
+    "objects": 39,
+    "folders": [
+      "inklabels.zarr",
+      "supervision.zarr",
+      "validation.zarr"
+    ]
+  }
+}

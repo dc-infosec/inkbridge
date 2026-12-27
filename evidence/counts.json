@@ -1,0 +1,460 @@
+{
+  "0500p2-1": {
+    "entry": "0500p2/-1",
+    "sample": "PHerc0500P2",
+    "segment": "20250825181859--1",
+    "old_render": "PHerc0500P2/segments/20250825181859--1/surface-volumes/2.215um-0.4m-111keV-volume-20250526151718.zarr/",
+    "new_render": "PHerc0500P2/segments/20250825181859--1/surface-volumes/2.215um-0.4m-111keV-volume-20250526151718-t2.zarr/",
+    "source_labels": "PHerc0500P2/segments/20250825181859--1/ink-labels/2.215um-volume-20250526151718/20260918/",
+    "shape_yx": [
+      24791,
+      13877
+    ],
+    "source_shape_yx": [
+      24760,
+      13880
+    ],
+    "input_supervision": 45291573,
+    "input_inklabels": 9642422,
+    "source_supervision_hit": 45207623,
+    "ink_outside_supervision": 0,
+    "output": {
+      "inklabels": 9673636,
+      "supervision": 45426986,
+      "validation": 225298432,
+      "warp_support": 225298432
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0841-1742": {
+    "entry": "841/auto_grown_20260220174252405",
+    "sample": "PHerc0841",
+    "segment": "20260221022814-auto_grown_20260220174252405",
+    "old_render": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "new_render": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803-t2.zarr/",
+    "source_labels": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "shape_yx": [
+      14655,
+      19098
+    ],
+    "source_shape_yx": [
+      14660,
+      19100
+    ],
+    "input_supervision": 19440069,
+    "input_inklabels": 4464854,
+    "source_supervision_hit": 19348951,
+    "ink_outside_supervision": 57919,
+    "output": {
+      "inklabels": 4449820,
+      "supervision": 19381240,
+      "validation": 201486336,
+      "warp_support": 201486336
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0841-w00": {
+    "entry": "841/w00",
+    "sample": "PHerc0841",
+    "segment": "20260220213127-w00",
+    "old_render": "PHerc0841/segments/20260220213127-w00/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "new_render": "PHerc0841/segments/20260220213127-w00/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803-t2.zarr/",
+    "source_labels": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "shape_yx": [
+      16448,
+      18553
+    ],
+    "source_shape_yx": [
+      16460,
+      18560
+    ],
+    "input_supervision": 24334267,
+    "input_inklabels": 6164683,
+    "source_supervision_hit": 24038329,
+    "ink_outside_supervision": 762048,
+    "output": {
+      "inklabels": 6112224,
+      "supervision": 24097476,
+      "validation": 211260635,
+      "warp_support": 213489664
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0841-1445": {
+    "entry": "841/auto_grown_20260220144552896",
+    "sample": "PHerc0841",
+    "segment": "20260220214732-auto_grown_20260220144552896",
+    "old_render": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "new_render": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803-t2.zarr/",
+    "source_labels": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "shape_yx": [
+      18085,
+      18397
+    ],
+    "source_shape_yx": [
+      18080,
+      18400
+    ],
+    "input_supervision": 14940957,
+    "input_inklabels": 4841555,
+    "source_supervision_hit": 14908059,
+    "ink_outside_supervision": 9047,
+    "output": {
+      "inklabels": 4842308,
+      "supervision": 14943641,
+      "validation": 212329221,
+      "warp_support": 214686720
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0139-w035": {
+    "entry": "ink_9um/native9/w035",
+    "sample": "PHerc0139",
+    "segment": "20260317000000-w035_2026031718",
+    "old_render": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "new_render": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "source_labels": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "shape_yx": [
+      5801,
+      5227
+    ],
+    "source_shape_yx": [
+      5820,
+      5240
+    ],
+    "input_supervision": 1071121,
+    "input_inklabels": 396164,
+    "source_supervision_hit": 1064055,
+    "ink_outside_supervision": 62134,
+    "output": {
+      "inklabels": 394510,
+      "supervision": 1065326,
+      "warp_support": 24558592
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0139-w040": {
+    "entry": "ink_9um/native9/w040",
+    "sample": "PHerc0139",
+    "segment": "20250831000000-w040_2025083102",
+    "old_render": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "new_render": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "source_labels": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "shape_yx": [
+      6375,
+      7954
+    ],
+    "source_shape_yx": [
+      6400,
+      7980
+    ],
+    "input_supervision": 1629734,
+    "input_inklabels": 745657,
+    "source_supervision_hit": 1617752,
+    "ink_outside_supervision": 28231,
+    "output": {
+      "inklabels": 739670,
+      "supervision": 1618867,
+      "warp_support": 42707968
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0139-w039": {
+    "entry": "ink_9um/native9/w039",
+    "sample": "PHerc0139",
+    "segment": "20260302000000-w039_2026030210",
+    "old_render": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "new_render": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "source_labels": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "shape_yx": [
+      8528,
+      7687
+    ],
+    "source_shape_yx": [
+      8560,
+      7720
+    ],
+    "input_supervision": 576220,
+    "input_inklabels": 184948,
+    "source_supervision_hit": 567352,
+    "ink_outside_supervision": 2473,
+    "output": {
+      "inklabels": 182562,
+      "supervision": 567650,
+      "warp_support": 40422400
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0139-w041": {
+    "entry": "ink_9um/native9/w041",
+    "sample": "PHerc0139",
+    "segment": "20260108000000-w041_2026010816",
+    "old_render": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "new_render": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "source_labels": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "shape_yx": [
+      6170,
+      7995
+    ],
+    "source_shape_yx": [
+      6200,
+      8020
+    ],
+    "input_supervision": 555629,
+    "input_inklabels": 231421,
+    "source_supervision_hit": 551655,
+    "ink_outside_supervision": 1533,
+    "output": {
+      "inklabels": 229758,
+      "supervision": 551924,
+      "warp_support": 42127360
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0139-w044": {
+    "entry": "ink_9um/native9/w044",
+    "sample": "PHerc0139",
+    "segment": "20260115000000-w044_2026011522",
+    "old_render": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "new_render": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "source_labels": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "shape_yx": [
+      6027,
+      8138
+    ],
+    "source_shape_yx": [
+      6040,
+      8160
+    ],
+    "input_supervision": 1190307,
+    "input_inklabels": 455469,
+    "source_supervision_hit": 1184460,
+    "ink_outside_supervision": 4205,
+    "output": {
+      "inklabels": 454598,
+      "supervision": 1186858,
+      "warp_support": 42578944
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w029": {
+    "entry": "1667/w029_20251212185248662_2um",
+    "sample": "PHerc1667",
+    "segment": "20251212185248-w029_20251212185248662_flatboi",
+    "old_render": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      38182,
+      31587
+    ],
+    "source_shape_yx": [
+      38000,
+      31320
+    ],
+    "input_supervision": 25442627,
+    "input_inklabels": 7017176,
+    "source_supervision_hit": 25216334,
+    "ink_outside_supervision": 1735,
+    "output": {
+      "inklabels": 7070346,
+      "supervision": 25646815,
+      "validation": 6129570,
+      "warp_support": 1007815680
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w028": {
+    "entry": "1667/w028_20251208130119156_2um",
+    "sample": "PHerc1667",
+    "segment": "20251208130119-w028_20251208130119156_flatboi",
+    "old_render": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      37588,
+      30598
+    ],
+    "source_shape_yx": [
+      37420,
+      30340
+    ],
+    "input_supervision": 19895207,
+    "input_inklabels": 5368843,
+    "source_supervision_hit": 19790529,
+    "ink_outside_supervision": 119463,
+    "output": {
+      "inklabels": 5395724,
+      "supervision": 20120076,
+      "validation": 6484340,
+      "warp_support": 971982848
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w031": {
+    "entry": "1667/w031_2025122323_2um",
+    "sample": "PHerc1667",
+    "segment": "20251223230000-w031_2025122323_flatboi",
+    "old_render": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      37654,
+      32445
+    ],
+    "source_shape_yx": [
+      37480,
+      32180
+    ],
+    "input_supervision": 51502655,
+    "input_inklabels": 13745748,
+    "source_supervision_hit": 50935205,
+    "ink_outside_supervision": 1393319,
+    "output": {
+      "inklabels": 13855989,
+      "supervision": 51690913,
+      "validation": 9498048,
+      "warp_support": 912280576
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w018": {
+    "entry": "1667/w018_20240304144031_2um",
+    "sample": "PHerc1667",
+    "segment": "20240304144031-w018_20240304144031_flatboi",
+    "old_render": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      42600,
+      98916
+    ],
+    "source_shape_yx": [
+      42380,
+      98100
+    ],
+    "input_supervision": 252744550,
+    "input_inklabels": 56831198,
+    "source_supervision_hit": 250118527,
+    "ink_outside_supervision": 281943,
+    "output": {
+      "inklabels": 57202252,
+      "supervision": 254223081,
+      "validation": 31220166,
+      "warp_support": 3863130112
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w013": {
+    "entry": "1667/w013_20240304141531_2um",
+    "sample": "PHerc1667",
+    "segment": "20240304141531-w013_20240304141531_flatboi",
+    "old_render": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      41809,
+      80254
+    ],
+    "source_shape_yx": [
+      41600,
+      79600
+    ],
+    "input_supervision": 53581425,
+    "input_inklabels": 15980272,
+    "source_supervision_hit": 53026141,
+    "ink_outside_supervision": 0,
+    "output": {
+      "inklabels": 16100549,
+      "supervision": 53891785,
+      "warp_support": 3127681024
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "1667-w023": {
+    "entry": "1667/w023_20240304161941_2um",
+    "sample": "PHerc1667",
+    "segment": "20240304161941-w023_20240304161941_flatboi",
+    "old_render": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+    "new_render": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048-t2.zarr/",
+    "source_labels": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/",
+    "shape_yx": [
+      42072,
+      103203
+    ],
+    "source_shape_yx": [
+      41860,
+      102360
+    ],
+    "input_supervision": 95646759,
+    "input_inklabels": 22669842,
+    "source_supervision_hit": 94882454,
+    "ink_outside_supervision": 236674,
+    "output": {
+      "inklabels": 22863991,
+      "supervision": 96360605,
+      "validation": 9554262,
+      "warp_support": 3920427008
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  },
+  "0009b-0557": {
+    "entry": "0009b/auto_grown_20250919055754487_inp_hr_2um",
+    "sample": "PHerc0009B",
+    "segment": "20250919125754-auto_grown_20250919055754487_inp_hr",
+    "old_render": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr/",
+    "new_render": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339-t2.zarr/",
+    "source_labels": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/ink-labels/2.401um-volume-20250820154339/20260918/",
+    "shape_yx": [
+      25333,
+      20511
+    ],
+    "source_shape_yx": [
+      25360,
+      20520
+    ],
+    "input_supervision": 44309156,
+    "input_inklabels": 9898417,
+    "source_supervision_hit": 44045685,
+    "ink_outside_supervision": 0,
+    "output": {
+      "inklabels": 9886046,
+      "supervision": 44229746,
+      "validation": 12578729,
+      "warp_support": 448408576
+    },
+    "knot_spacing": 32,
+    "pyramid": "[::2, ::2]",
+    "units": "pixel counts"
+  }
+}

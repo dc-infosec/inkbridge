@@ -1,0 +1,86 @@
+{
+  "1667-w029": {
+    "supervised": 100224,
+    "included": 100224,
+    "positives": 27607,
+    "auc": {
+      "local": 0.9089180168129531,
+      "same": 0.7580392488279659,
+      "resize": 0.9089165819617705,
+      "affine": 0.9087497715954106
+    },
+    "path": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/ink-detection/PHerc1667-20251212185248-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "9a0efe260f48450a38e87fcca3df289e4f1f704fbe5dddf0596a1c6c06400977",
+    "nbytes": 121066015
+  },
+  "1667-w028": {
+    "supervised": 78610,
+    "included": 78610,
+    "positives": 20608,
+    "auc": {
+      "local": 0.9212472833382165,
+      "same": 0.8081088307574155,
+      "resize": 0.9126348989344659,
+      "affine": 0.9210206098523375
+    },
+    "path": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/ink-detection/PHerc1667-20251208130119-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "96b9ab16a840d170a86c461d2683b56f47e4f654125bf50c5879249ec23ac65c",
+    "nbytes": 123720890
+  },
+  "1667-w031": {
+    "supervised": 201857,
+    "included": 201857,
+    "positives": 48652,
+    "auc": {
+      "local": 0.8948013718275906,
+      "same": 0.803841557221167,
+      "resize": 0.8828932286497764,
+      "affine": 0.8947915191761865
+    },
+    "path": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/ink-detection/PHerc1667-20251223230000-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "6d338a43267f941dd5525e0f982cba018d5323297a3b6f42edcd79dbc698ac0b",
+    "nbytes": 89992170
+  },
+  "1667-w018": {
+    "supervised": 993131,
+    "included": 993131,
+    "positives": 222445,
+    "auc": {
+      "local": 0.9273756479471725,
+      "same": 0.7067393986790848,
+      "resize": 0.9179932035892353,
+      "affine": 0.9272051958204056
+    },
+    "path": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/ink-detection/PHerc1667-20240304144031-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "94c24b359b52409c1bb180bd11c72c987e5cf4abbfec388981a6960fd22892a9",
+    "nbytes": 342712898
+  },
+  "1667-w013": {
+    "supervised": 210477,
+    "included": 210477,
+    "positives": 62890,
+    "auc": {
+      "local": 0.9597819291536065,
+      "same": 0.9047003677410308,
+      "resize": 0.9439425643736316,
+      "affine": 0.9594207626398171
+    },
+    "path": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/ink-detection/PHerc1667-20240304141531-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "8f3a29059df5c0de2f29f28a441850ab1888344d75941ff1b6f771a9852f5288",
+    "nbytes": 293958848
+  },
+  "1667-w023": {
+    "supervised": 376171,
+    "included": 376171,
+    "positives": 88403,
+    "auc": {
+      "local": 0.8829702547451497,
+      "same": 0.626858439875296,
+      "resize": 0.8779525732649206,
+      "affine": 0.8829523289595418
+    },
+    "path": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/ink-detection/PHerc1667-20240304161941-2.399um-0.22m-78keV-volume-20251217075048-t2-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+    "sha256": "da9d15aa1af2781ff1165feb8ddd42ae0f55c1c2b3c3c4ad515aea95d4fbee2f",
+    "nbytes": 388706483
+  }
+}

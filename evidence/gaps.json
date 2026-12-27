@@ -1,0 +1,178 @@
+{
+  "0500p2-1": {
+    "sampled": 45207623,
+    "missed": 83950,
+    "missed_ink": 11021,
+    "outside_1": 14592,
+    "missed_ink_outside_1": 0,
+    "outside_4": 12921,
+    "missed_ink_outside_4": 0,
+    "outside_16": 7093,
+    "missed_ink_outside_16": 0
+  },
+  "0841-1742": {
+    "sampled": 19348951,
+    "missed": 91118,
+    "missed_ink": 21623,
+    "outside_1": 30489,
+    "missed_ink_outside_1": 8615,
+    "outside_4": 26025,
+    "missed_ink_outside_4": 7292,
+    "outside_16": 11302,
+    "missed_ink_outside_16": 2896
+  },
+  "0841-w00": {
+    "sampled": 24038329,
+    "missed": 295938,
+    "missed_ink": 62179,
+    "outside_1": 195723,
+    "missed_ink_outside_1": 41654,
+    "outside_4": 174225,
+    "missed_ink_outside_4": 37474,
+    "outside_16": 94227,
+    "missed_ink_outside_16": 20984
+  },
+  "0841-1445": {
+    "sampled": 14908059,
+    "missed": 32898,
+    "missed_ink": 9116,
+    "outside_1": 1976,
+    "missed_ink_outside_1": 0,
+    "outside_4": 1520,
+    "missed_ink_outside_4": 0,
+    "outside_16": 261,
+    "missed_ink_outside_16": 0
+  },
+  "0139-w035": {
+    "sampled": 1064055,
+    "missed": 7066,
+    "missed_ink": 2209,
+    "outside_1": 0,
+    "missed_ink_outside_1": 0,
+    "outside_4": 0,
+    "missed_ink_outside_4": 0,
+    "outside_16": 0,
+    "missed_ink_outside_16": 0
+  },
+  "0139-w040": {
+    "sampled": 1617752,
+    "missed": 11982,
+    "missed_ink": 5830,
+    "outside_1": 270,
+    "missed_ink_outside_1": 89,
+    "outside_4": 152,
+    "missed_ink_outside_4": 31,
+    "outside_16": 0,
+    "missed_ink_outside_16": 0
+  },
+  "0139-w039": {
+    "sampled": 567352,
+    "missed": 8868,
+    "missed_ink": 2529,
+    "outside_1": 3906,
+    "missed_ink_outside_1": 1023,
+    "outside_4": 3192,
+    "missed_ink_outside_4": 795,
+    "outside_16": 1056,
+    "missed_ink_outside_16": 129
+  },
+  "0139-w041": {
+    "sampled": 551655,
+    "missed": 3974,
+    "missed_ink": 1833,
+    "outside_1": 0,
+    "missed_ink_outside_1": 0,
+    "outside_4": 0,
+    "missed_ink_outside_4": 0,
+    "outside_16": 0,
+    "missed_ink_outside_16": 0
+  },
+  "0139-w044": {
+    "sampled": 1184460,
+    "missed": 5847,
+    "missed_ink": 2220,
+    "outside_1": 0,
+    "missed_ink_outside_1": 0,
+    "outside_4": 0,
+    "missed_ink_outside_4": 0,
+    "outside_16": 0,
+    "missed_ink_outside_16": 0
+  },
+  "1667-w029": {
+    "sampled": 25216334,
+    "missed": 226293,
+    "missed_ink": 54139,
+    "outside_1": 141393,
+    "missed_ink_outside_1": 28022,
+    "outside_4": 123875,
+    "missed_ink_outside_4": 24434,
+    "outside_16": 62381,
+    "missed_ink_outside_16": 11688
+  },
+  "1667-w028": {
+    "sampled": 19790529,
+    "missed": 104678,
+    "missed_ink": 41513,
+    "outside_1": 54034,
+    "missed_ink_outside_1": 28959,
+    "outside_4": 46263,
+    "missed_ink_outside_4": 25030,
+    "outside_16": 20812,
+    "missed_ink_outside_16": 11815
+  },
+  "1667-w031": {
+    "sampled": 50935205,
+    "missed": 567450,
+    "missed_ink": 79753,
+    "outside_1": 442082,
+    "missed_ink_outside_1": 53160,
+    "outside_4": 388752,
+    "missed_ink_outside_4": 46302,
+    "outside_16": 203530,
+    "missed_ink_outside_16": 23466
+  },
+  "1667-w018": {
+    "sampled": 250118527,
+    "missed": 2626023,
+    "missed_ink": 512516,
+    "outside_1": 1858429,
+    "missed_ink_outside_1": 347945,
+    "outside_4": 1653975,
+    "missed_ink_outside_4": 308784,
+    "outside_16": 911038,
+    "missed_ink_outside_16": 163418
+  },
+  "1667-w013": {
+    "sampled": 53026141,
+    "missed": 555284,
+    "missed_ink": 133123,
+    "outside_1": 416659,
+    "missed_ink_outside_1": 94808,
+    "outside_4": 368280,
+    "missed_ink_outside_4": 85200,
+    "outside_16": 191649,
+    "missed_ink_outside_16": 48029
+  },
+  "1667-w023": {
+    "sampled": 94882454,
+    "missed": 764305,
+    "missed_ink": 135434,
+    "outside_1": 548324,
+    "missed_ink_outside_1": 87165,
+    "outside_4": 486637,
+    "missed_ink_outside_4": 78289,
+    "outside_16": 262602,
+    "missed_ink_outside_16": 44740
+  },
+  "0009b-0557": {
+    "sampled": 44045685,
+    "missed": 263471,
+    "missed_ink": 59340,
+    "outside_1": 8020,
+    "missed_ink_outside_1": 0,
+    "outside_4": 6916,
+    "missed_ink_outside_4": 0,
+    "outside_16": 3220,
+    "missed_ink_outside_16": 0
+  }
+}
